@@ -6,7 +6,9 @@ The available torque can be converted to force on the vehicle using the gear rat
 The force applied on the vehicle by the engine is further limited by an assumption that the tires cannot accelerate the vehicle at greater than about 8 m/s/s without breaking loose. The impact of these heuristic approximations is probably mostly noticed in that the car seems to accelerate at low speeds a bit faster than is realistic, but the overall effect is pretty close to a realistic feel for a heavy sedan such as a BMW 3 series.
 
 Here is the result of punching the accelerator and going flat-out from zero to 60 in 7.1 seconds:
+
 ![](https://raw.githubusercontent.com/tdunning/log-synth/master/images/fast-acceleration.png)
+
 The right hand axis is RPM and corresponds to the green trace. The left hand axis is speed in MPH.
 ## The Gears
 To get some kind of reasonable values for gear ratios, I used the following RPM data that I had kicking around and drew some kind of sort of straight lines to work out some relationships.
